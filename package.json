@@ -1,0 +1,21 @@
+{
+  "name": "simple-express-api",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dompurify": "^3.3.1",
+    "express": "^4.18.2",
+    "express-validator": "^7.3.1",
+    "helmet": "^7.0.0",
+    "jsdom": "^27.4.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
